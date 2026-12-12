@@ -1145,7 +1145,7 @@
       "set_name": "CP6: Expansion Pack 20th Anniversary",
       "card_number": "091",
       "pokemon_name": "M Charizard EX - 091/087",
-      "price": 1500.0,
+      "price": 1200.0,
       "source": "justtcg",
       "extra": {
         "game": "pokemon-jp",
@@ -1156,7 +1156,7 @@
         "jp_set_name": "CP6: Expansion Pack 20th Anniversary",
         "jp_condition": "Near Mint",
         "jp_printing": "1st Edition Holofoil - Japanese",
-        "jp_price_change_7d": null,
+        "jp_price_change_7d": 0,
         "jp_price_change_30d": 0
       }
     },
@@ -1301,5 +1301,5 @@
       }
     }
   ],
-  "fetched_at": "2026-12-11"
+  "fetched_at": "2026-12-12"
 }
