@@ -1085,7 +1085,7 @@
       "set_name": "S-P: Sword & Shield Promos",
       "card_number": "227",
       "pokemon_name": "Pikachu - 227/S-P",
-      "price": 1799.0,
+      "price": 1300.0,
       "source": "justtcg",
       "extra": {
         "game": "pokemon-jp",
@@ -1096,8 +1096,8 @@
         "jp_set_name": "S-P",
         "jp_condition": "Near Mint",
         "jp_printing": "Holofoil - Japanese",
-        "jp_price_change_7d": 0,
-        "jp_price_change_30d": 0
+        "jp_price_change_7d": 44.44,
+        "jp_price_change_30d": 44.44
       }
     },
     {
@@ -1301,5 +1301,5 @@
       }
     }
   ],
-  "fetched_at": "2027-01-01"
+  "fetched_at": "2027-01-02"
 }
